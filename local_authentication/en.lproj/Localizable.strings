@@ -1,0 +1,13 @@
+/* 
+  Localizable.strings
+  local_authentication
+
+  Created by Pham Hoang Minh on 26/05/2021.
+  
+*/
+"header_text" = "Current Language";
+"change_language" = "Change Language";
+"face_id" = "Face ID";
+"login" = "Login";
+"nothing" = "Nothing to see here";
+"secret" = "Secret stuff!";
